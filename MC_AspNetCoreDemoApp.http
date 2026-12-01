@@ -1,0 +1,6 @@
+@MC_AspNetCoreDemoApp_HostAddress = http://localhost:5174
+
+GET {{MC_AspNetCoreDemoApp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
